@@ -1,0 +1,21 @@
+== Selecting cases ==
+  case A: xai-series\data\brain_mri\testing\glioma_tumor\image(73).jpg  true=glioma_tumor pred=glioma_tumor conf=1.0000
+  case B: xai-series\data\brain_mri\testing\glioma_tumor\image(35).jpg  true=glioma_tumor pred=no_tumor conf=0.9997
+  case C: xai-series\data\brain_mri\testing\no_tumor\image(31).jpg  true=no_tumor pred=no_tumor conf=0.9798
+  case D: xai-series\data\brain_mri\testing\glioma_tumor\image(28).jpg  true=glioma_tumor pred=meningioma_tumor conf=1.0000
+== Loading model ==
+== Explaining case A ==
+   logit(target)=13.7127  sum(R)=0.9245  ratio=0.067
+C:\Users\21931\Desktop\人工智能\WQF7009&XAI&卢教授&周日\第6周\作业习题\作业\code\02_explain_cases.py:104: RuntimeWarning: invalid value encountered in power
+  rgba[..., 3] = np.clip(((v - 0.12) / 0.88) ** 1.3, 0, 1) * alpha
+   figure -> fig_case_A.png
+== Explaining case B ==
+   logit(target)=9.9038  sum(R)=0.5408  ratio=0.055
+   figure -> fig_case_B.png
+== Explaining case C ==
+   logit(target)=7.6109  sum(R)=0.6975  ratio=0.092
+   figure -> fig_case_C.png
+== Explaining case D ==
+   logit(target)=9.3364  sum(R)=1.6976  ratio=0.182
+   figure -> fig_case_D.png
+done.

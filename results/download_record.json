@@ -1,0 +1,11 @@
+{
+  "repository": "SartajBhuvaji/Brain-Tumor-Classification-DataSet",
+  "branch": "master",
+  "commit_sha": "3ea9f4eae54c67e5bddbf6f7a73582967a5f5f79",
+  "commit_date": "2020-05-24T16:17:52Z",
+  "archive": "Brain-Tumor-Classification-DataSet-master.zip",
+  "archive_sha256": "036a7526ab755cfea015e5e51ba687729eeb8fb3dddb4b80dda2e7b3d1c0654b",
+  "archive_bytes": 91198591,
+  "access_date": "2026-11-28",
+  "local_path": "xai-series/data/brain_mri/"
+}

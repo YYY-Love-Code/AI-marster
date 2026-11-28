@@ -1,0 +1,102 @@
+{
+  "unique": 3027,
+  "groups": 166,
+  "extra_copies": 237,
+  "cross_split_groups": 64,
+  "within_split_groups": 102,
+  "cross_split_files": 171,
+  "examples": [
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(1).jpg"
+      ],
+      [
+        "training",
+        "no_tumor",
+        "image(48).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(25).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(73).jpg"
+      ]
+    ],
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(10).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(35).jpg"
+      ]
+    ],
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(11).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(36).jpg"
+      ]
+    ],
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(12).jpg"
+      ],
+      [
+        "training",
+        "no_tumor",
+        "image(54).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(37).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(79).jpg"
+      ]
+    ],
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(13).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(38).jpg"
+      ]
+    ],
+    [
+      [
+        "training",
+        "no_tumor",
+        "image(14).jpg"
+      ],
+      [
+        "testing",
+        "no_tumor",
+        "image(39).jpg"
+      ]
+    ]
+  ]
+}

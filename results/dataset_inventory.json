@@ -1,0 +1,1006 @@
+{
+  "rows": [
+    {
+      "split": "training",
+      "class": "glioma_tumor",
+      "files": 826,
+      "readable": 826
+    },
+    {
+      "split": "training",
+      "class": "meningioma_tumor",
+      "files": 822,
+      "readable": 822
+    },
+    {
+      "split": "training",
+      "class": "no_tumor",
+      "files": 395,
+      "readable": 395
+    },
+    {
+      "split": "training",
+      "class": "pituitary_tumor",
+      "files": 827,
+      "readable": 827
+    },
+    {
+      "split": "testing",
+      "class": "glioma_tumor",
+      "files": 100,
+      "readable": 100
+    },
+    {
+      "split": "testing",
+      "class": "meningioma_tumor",
+      "files": 115,
+      "readable": 115
+    },
+    {
+      "split": "testing",
+      "class": "no_tumor",
+      "files": 105,
+      "readable": 105
+    },
+    {
+      "split": "testing",
+      "class": "pituitary_tumor",
+      "files": 74,
+      "readable": 74
+    }
+  ],
+  "duplicates": [
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (184).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (162).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (2).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (126).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (272).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (271).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (294).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (289).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (336).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (335).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (649).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (629).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (763).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (762).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (86).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\glioma_tumor\\gg (104).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m (183).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m (182).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(134).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(101).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(16).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(15).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(172).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(170).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(200).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(100).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(202).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(2).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(98).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m1(101).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m3 (165).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\meningioma_tumor\\m3 (164).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (14).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (13).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (16).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (15).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (26).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (13).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image (31).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\6.jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(106).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(101).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(107).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(102).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(108).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(103).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(110).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(105).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(148).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(145).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(149).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(144).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(150).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(146).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(155).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(142).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(156).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(143).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(157).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(142).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(160).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(144).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(161).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(153).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(167).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(166).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(172).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(166).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(181).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(138).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(186).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(173).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(200).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(127).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(201).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(169).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(206).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(204).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(208).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(195).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(218).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(212).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(235).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(211).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(238).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(171).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(239).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(164).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(244).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(213).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(25).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(251).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(177).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(253).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(249).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(256).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(173).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(27).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(16).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(279).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(252).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(28).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(281).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(276).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(287).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(215).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(29).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(292).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(171).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(30).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(302).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(168).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(306).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(246).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(35).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(42).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(46).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(36).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(48).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(50).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(23).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(53).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(171).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(54).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(12).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(56).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(59).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(7).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(39).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(72).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(146).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(73).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(143).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(75).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(146).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(76).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(143).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(77).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(158).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(8).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\no_tumor\\image.jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(45).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (197).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (196).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (240).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (140).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (243).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (242).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (252).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (251).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (303).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (302).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (389).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (388).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (408).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (407).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (566).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (565).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (567).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (565).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (568).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (565).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (579).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (578).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (580).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (578).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (738).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (737).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (742).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (741).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (752).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (751).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (781).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (780).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (826).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\pituitary_tumor\\p (825).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(12).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(11).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(29).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(28).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(46).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(31).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(55).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(50).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(6).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(3).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(65).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(64).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(71).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(70).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(79).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(28).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(80).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(77).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(84).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(30).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(90).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(11).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(94).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(93).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(95).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(97).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(26).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(99).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(98).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image.jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\glioma_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\meningioma_tumor\\image(24).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\meningioma_tumor\\image(118).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\meningioma_tumor\\image(62).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\meningioma_tumor\\image(60).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(10).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(100).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(266).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(101).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(326).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(102).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(268).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(103).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(270).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(104).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(272).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(11).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(60).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(15).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(16).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(21).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(44).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(22).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(36).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(24).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(45).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(25).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(26).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(2).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(27).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(3).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(28).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(4).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(29).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(5).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(30).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(6).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(31).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(43).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(32).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(39).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(33).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(34).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(9).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(35).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(10).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(36).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(11).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(37).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(12).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(38).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(13).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(39).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(14).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(40).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(15).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(41).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(16).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(42).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(17).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(43).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(18).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(44).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(19).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(45).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(46).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(47).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(22).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(48).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(23).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(49).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(50).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(51).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(26).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(52).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(16).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(53).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(54).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(21).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(55).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(56).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(31).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(57).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(32).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(58).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(33).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(59).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(34).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(60).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(20).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(61).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(36).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(62).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(37).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(63).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(38).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(64).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(39).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(65).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(40).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(66).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(67).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(68).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(43).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(69).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(44).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(70).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(45).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(71).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(36).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(72).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(47).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(73).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(74).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(49).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(75).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(23).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(76).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(51).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(77).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(52).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(78).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(171).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(79).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(12).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(80).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(55).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(81).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(82).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(57).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(83).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(58).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(84).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(24).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(85).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(60).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(86).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(61).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(87).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(62).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(88).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(63).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(89).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(64).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(9).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(55).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(90).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(65).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(91).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(66).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(92).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(67).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(93).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(68).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(94).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(69).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(95).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(70).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(96).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(71).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(97).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(262).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(98).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(264).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\no_tumor\\image(99).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\training\\no_tumor\\image(325).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(2).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(20).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(19).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(21).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(19).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(23).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(22).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(28).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(27).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(3).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(1).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(36).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(35).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(37).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(35).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(42).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(43).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(41).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(45).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(44).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(46).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(44).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(48).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(47).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(49).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(47).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(51).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(38).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(52).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(38).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(54).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(53).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(55).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(53).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(57).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(56).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(6).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(5).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(61).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(60).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(64).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(63).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(66).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(65).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(68).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(67).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(70).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(69).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(77).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(76).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(78).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(76).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(8).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(7).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(82).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(81).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(86).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(85).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(88).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(87).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(90).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(89).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(91).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(89).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(93).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(92).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(95).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(94).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(96).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(92).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(97).jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(92).jpg"
+    },
+    {
+      "file": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image.jpg",
+      "duplicate_of": "xai-series\\data\\brain_mri\\testing\\pituitary_tumor\\image(85).jpg"
+    }
+  ],
+  "unreadable": [],
+  "total": 3264,
+  "training": 2870,
+  "testing": 394
+}

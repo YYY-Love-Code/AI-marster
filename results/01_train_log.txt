@@ -1,0 +1,27 @@
+== Task 1 / 2: dataset inventory ==
+  training glioma_tumor          826 files (826 readable)
+  training meningioma_tumor      822 files (822 readable)
+  training no_tumor              395 files (395 readable)
+  training pituitary_tumor       827 files (827 readable)
+  testing  glioma_tumor          100 files (100 readable)
+  testing  meningioma_tumor      115 files (115 readable)
+  testing  no_tumor              105 files (105 readable)
+  testing  pituitary_tumor        74 files (74 readable)
+  unreadable=0 duplicate_pairs=237
+== Frozen VGG16 feature cache ==
+  cache reused: train (2870, 4096), test (394, 4096)
+== Quick refit: reusing selected epochs=20 ==
+== Refit head on all training images ==
+    epoch 5/20 loss 0.1577
+    epoch 10/20 loss 0.0496
+    epoch 15/20 loss 0.0235
+    epoch 20/20 loss 0.0110
+== Install head in pretrained VGG16 and evaluate complete test set ==
+  full test pass: 68.0s
+  test n=394 accuracy=0.7614 balanced=0.7546
+  confusion matrix (rows=true, cols=pred):
+ [[ 22  53  25   0]
+ [  1 112   2   0]
+ [  0   0 105   0]
+ [  0   7   6  61]]
+done.

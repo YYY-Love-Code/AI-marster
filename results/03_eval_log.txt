@@ -1,0 +1,15 @@
+== Ablation / region / agreement: case A ==
+   LRP del/ins AUC 0.941/0.939 | Grad-CAM 0.153/0.655 | agreement rho=0.050
+== Ablation / region / agreement: case B ==
+   LRP del/ins AUC 0.767/0.978 | Grad-CAM 0.366/0.771 | agreement rho=-0.081
+== Ablation / region / agreement: case C ==
+   LRP del/ins AUC 0.330/0.283 | Grad-CAM 0.198/0.504 | agreement rho=0.075
+== Ablation / region / agreement: case D ==
+   LRP del/ins AUC 0.354/0.748 | Grad-CAM 0.798/0.959 | agreement rho=0.034
+== Sensitivity-n: case A ==
+== Sensitivity-n: case B ==
+== Sanity checks (model / data randomisation) ==
+   head: LRP rho=-0.276 Grad-CAM rho=-0.328
+   last_conv: LRP rho=-0.235 Grad-CAM rho=-0.190
+   data: LRP rho=-0.022 Grad-CAM rho=-0.078
+done.
