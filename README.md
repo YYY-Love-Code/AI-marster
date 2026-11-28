@@ -36,9 +36,8 @@ python code/01_prepare_and_train.py     # cache features, train the head, evalua
 python code/02_explain_cases.py         # LRP + Grad-CAM maps for cases A-D
 python code/03_evaluate_explanations.py # ablation, sensitivity-n, randomisation checks
 python code/04_figures.py               # evidence plates and method schematic
-python code/05_build_report.py          # English report from the supplied template
-python code/06_build_slides.py          # English deck
-python code/07_build_chinese.py         # Chinese reading copies
+python code/05_build_report.py          # report from the supplied template
+python code/06_build_slides.py          # presentation deck
 ```
 
 `01_prepare_and_train.py --quick` reuses the cached embeddings and the
@@ -57,7 +56,7 @@ in the documents comes from a file in this repository.
 │   ├── 02_explain_cases.py
 │   ├── 03_evaluate_explanations.py
 │   ├── 04_figures.py
-│   ├── 05_build_report.py / 06_build_slides.py / 07_build_chinese.py
+│   ├── 05_build_report.py / 06_build_slides.py
 ├── figures/                             every PNG used in the report and deck
 ├── results/                             metrics, logs, per-image predictions, attributions
 └── xai-series/                          course starter code (00-05, utils.py)
