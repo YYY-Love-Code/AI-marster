@@ -7,25 +7,31 @@ A single ImageNet-pretrained VGG16 is explained with two propagation-based
 methods — LRP (following the course's `05_lrp.py`) and Grad-CAM — and the
 explanations are checked with the evaluation tools from Lecture 6.
 
-## What is *not* in this repository
+## What is in this repository, and what is not
+
+The 3264 MRI images (~89 MB, all JPEG) **are committed** under
+`xai-series/data/brain_mri/{training,testing}/<class>/`, so the folder layout
+is visible directly. `code/download_data.py` can rebuild that layout from the
+source archive and verify it against the recorded SHA-256.
+
+Large derived artefacts are not stored:
 
 | Item | Size | Why | How to get it |
 | --- | --- | --- | --- |
-| MRI images | ~97 MB, 3264 files | They are third-party data, and the source identity is fully pinned | `python code/download_data.py` |
 | `vgg16_brain_tumor_head.pt` | 512 MB | Exceeds GitHub's 100 MB per-file limit | `python code/01_prepare_and_train.py` |
 | `classifier_head.pt` | 64 MB | Derived artefact | same script |
 | `pooled_features.npz` | 17 MB | Cached embeddings | same script |
 | Report and slides | ~13 MB | Uploaded to the course portal as the assessed submission | see the submission bundle |
 
-The dataset download is verified against the SHA-256 recorded in
+The dataset is verified against the SHA-256 recorded in
 `results/download_record.json` (commit `3ea9f4eae54c67e5bddbf6f7a73582967a5f5f79`,
-master branch, 2020-05-24). A changed upstream archive makes the script stop
-rather than silently building a different dataset.
+master branch, 2020-05-24). A changed upstream archive makes the download
+script stop rather than silently building a different dataset.
 
 ## Quick start
 
 ```bash
-python code/download_data.py            # verify checksum, build training/ and testing/
+python code/download_data.py            # optional: rebuild / re-verify the images
 python code/01_prepare_and_train.py     # cache features, train the head, evaluate
 python code/02_explain_cases.py         # LRP + Grad-CAM maps for cases A-D
 python code/03_evaluate_explanations.py # ablation, sensitivity-n, randomisation checks
@@ -55,11 +61,11 @@ in the documents comes from a file in this repository.
 ├── figures/                             every PNG used in the report and deck
 ├── results/                             metrics, logs, per-image predictions, attributions
 └── xai-series/                          course starter code (00-05, utils.py)
-    └── data/README.md                   original dataset placement note
+    └── data/brain_mri/                  2870 training + 394 testing images, four classes
 ```
 
-`xai-series/data/brain_mri/{training,testing}/<class>/` is created by
-`download_data.py` and is git-ignored.
+`xai-series/data/brain_mri/{training,testing}/<class>/` holds 2870 training and
+394 testing images across glioma, meningioma, no-tumour and pituitary.
 
 ## Environment
 

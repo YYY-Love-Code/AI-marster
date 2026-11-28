@@ -8,8 +8,9 @@
 results/pooled_features.npz
 
 # ---- dataset ---------------------------------------------------------------
-# 3264 MRI images (~97 MB). Re-created by: python code/download_data.py
-xai-series/data/brain_mri/
+# The 3264 MRI images (~89 MB, all JPEG) are committed, so the training/testing
+# layout the assignment asks for is visible in the repository itself.
+# code/download_data.py can still rebuild and verify them from the source archive.
 
 # ---- local scratch / archives ---------------------------------------------
 .cache/
