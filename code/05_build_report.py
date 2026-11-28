@@ -17,6 +17,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Inches, Pt, RGBColor
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -24,6 +25,9 @@ from a2_config import CLASS_NAMES, CLASS_SHORT, FIG, RESULTS, SUBMISSION  # noqa
 
 TEMPLATE = SUBMISSION.parent / "Explainable_AI_Assignment_2_Report_Template.docx"
 OUT_EN = SUBMISSION / "WQF7009_YANG_YUYANG_26060369_Assignment2_Report.docx"
+
+REPO_URL = "https://github.com/YYY-Love-Code/AI-marster"
+REPO_SHORT = "github.com/YYY-Love-Code/AI-marster"
 
 NAVY = RGBColor(0x15, 0x3A, 0x5B)
 GREY = RGBColor(0x4A, 0x55, 0x68)
@@ -107,6 +111,38 @@ def para(text="", style="Normal", bold=False, italic=False, size=None,
         p.alignment = align
     p.paragraph_format.space_after = Pt(space_after)
     p.paragraph_format.line_spacing = 1.18
+    return p
+
+
+def add_hyperlink(paragraph, url, text=None, color="1E5AA8", size=10.5):
+    """Append a real w:hyperlink run so the URL is clickable in Word."""
+    r_id = paragraph.part.relate_to(url, RT.HYPERLINK, is_external=True)
+    link = OxmlElement("w:hyperlink")
+    link.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    # child order matters in CT_RPr: color -> sz -> u
+    c = OxmlElement("w:color")
+    c.set(qn("w:val"), color)
+    rpr.append(c)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(size * 2)))
+    rpr.append(sz)
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(u)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = text or url
+    run.append(t)
+    link.append(run)
+    paragraph._p.append(link)
+    return link
+
+
+def link_para(prefix, url, size=10.5, space_after=6):
+    p = para(prefix, size=size, space_after=space_after)
+    add_hyperlink(p, url, url, size=size)
     return p
 
 
@@ -244,7 +280,7 @@ kv("Course code", "WQF7009 — Explainable Artificial Intelligence")
 kv("Semester and academic year", "Semester 1, 2026/2027")
 kv("Submission date", "28 November 2026")
 kv("Second XAI method selected", "Grad-CAM (Selvaraju et al., 2017)")
-kv("Code and evidence location", "code/, xai-series/, figures/ and results/ in this submission; see Appendix A")
+kv("Code and evidence location", REPO_SHORT + "  (public repository; see Appendix A)")
 doc.add_paragraph()
 
 # ==========================================================================
@@ -1000,7 +1036,14 @@ for r in refs:
 # ==========================================================================
 page_break()
 h1("Appendix A  Implementation and evidence index")
+para(
+    "Code, figures and numerical outputs are in the public repository below. The submitted "
+    "bundle carries only this report and the slide deck, so every path in Table A1 is "
+    "relative to the repository root."
+)
+link_para("Repository: ", REPO_URL, size=10)
 table(["Supporting item", "File or report location"], [
+    ["Source code and reproducibility", REPO_SHORT + "  (public repository)"],
     ["Dataset access and folder evidence", "results/download_record.json, "
      "results/dataset_inventory.json, results/duplicate_analysis.json; "
      "xai-series/data/brain_mri/; figures/fig_dataset_evidence.png"],
@@ -1017,7 +1060,7 @@ table(["Supporting item", "File or report location"], [
      "results/test_predictions.npz, results/test_predictions.csv, "
      "results/case_register.json"],
     ["Report and slide generation", "code/05_build_report.py, code/06_build_slides.py"],
-    ["Environment and run instructions", "README.md in the submission root"],
+    ["Environment and run instructions", "README.md at the repository root"],
 ], [2.3, 4.2], "Table A1  Where each supporting item can be found.")
 
 h1("Appendix B  Supplementary results")

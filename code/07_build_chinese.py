@@ -380,11 +380,13 @@ p(f"同一个 VGG16、同一批图、同一个目标类别，LRP 与 Grad-CAM �
   f"这些热力图解释的是模型行为，不是疾病本身。")
 
 h1("8  文件与复现")
-p("英文正式报告：WQF7009_YANG_YUYANG_26060369_Assignment2_Report.docx；"
-  "英文演示：..._Slides.pptx；中文阅读版即本文件与 ..._Slides_中文版.pptx。"
-  "代码在 code/（01 训练、02 生成热图、03 量化评估、04 证据图、05 报告、06 幻灯片、07 中文版）；"
-  "课程原始代码与整理好的数据集在 xai-series/；全部图在 figures/；"
-  "数值、日志、逐图预测表在 results/。运行环境与复现步骤见 README.md。")
+p("提交内容只有四份文档：英文正式报告、英文演示，以及本文件与 ..._Slides_中文版.pptx。"
+  "代码不在提交包内，全部在公开仓库 github.com/YYY-Love-Code/AI-marster："
+  "code/ 下依次是 01 训练、02 生成热图、03 量化评估、04 证据图、05 报告、06 幻灯片、"
+  "07 中文版，以及负责重建数据集的 download_data.py；课程原始代码在 xai-series/；"
+  "全部图在 figures/；数值、日志、逐图预测表在 results/。"
+  "数据集与模型权重不进仓库：download_data.py 按 SHA-256 校验后重建 3264 张图，"
+  "01_prepare_and_train.py 重建权重。运行环境与复现步骤见仓库根目录的 README。")
 
 doc.save(str(OUT_DOC))
 print("written:", OUT_DOC)
@@ -812,7 +814,7 @@ zcard(s, 6.77, 1.78, 5.94, 4.40, "三点结论", [
     ("热力图解释的是模型行为，不是疾病本身。", RED, True)], TEAL, 11)
 znote(s, "最主要的局限：没有经过验证的肿瘤标注、没有病人级划分信息、没有临床复核。",
       y=6.35)
-zfoot(s)
+zfoot(s, "WQF7009 · 作业二 · YANG YUYANG（26060369） · 代码：github.com/YYY-Love-Code/AI-marster")
 
 
 def zvalidate():

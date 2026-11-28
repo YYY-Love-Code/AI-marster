@@ -24,6 +24,9 @@ from a2_config import CLASS_NAMES, CLASS_SHORT, FIG, RESULTS, SUBMISSION  # noqa
 
 OUT = SUBMISSION / "WQF7009_YANG_YUYANG_26060369_Assignment2_Slides.pptx"
 
+REPO_URL = "https://github.com/YYY-Love-Code/AI-marster"
+REPO_SHORT = "github.com/YYY-Love-Code/AI-marster"
+
 M = json.loads((RESULTS / "model_metrics.json").read_text(encoding="utf-8"))
 INV = json.loads((RESULTS / "dataset_inventory.json").read_text(encoding="utf-8"))
 DUP = json.loads((RESULTS / "duplicate_analysis.json").read_text(encoding="utf-8"))
@@ -690,9 +693,17 @@ para(tf, "Principal limitation: no validated tumour annotations, no patient-leve
          "information and no clinical review — so neither localisation accuracy nor "
          "clinical generalisation has been established.", 12, True, NAVY,
      first=True, space_after=0, line=1.18)
+tf = tb(s, 0.62, 6.56, 12.09, 0.28)
+_p = para(tf, "Code, figures and numerical outputs:  ", 9.5, False, MUTED,
+          first=True, space_after=0)
+_r = _p.add_run()
+_r.text = REPO_SHORT
+_r.font.size = Pt(9.5)
+_r.font.name = SANS
+_r.font.color.rgb = TEAL
+_r.hyperlink.address = REPO_URL
 footer(s, "Bach 2015 · Montavon 2019 · Selvaraju 2017 · Adebayo 2018 · "
           "Petsiuk 2018 · Ancona 2018 · WQF7009 Lectures 3 & 6")
-
 # --------------------------------------------------------------------------
 def validate():
     bad = []
